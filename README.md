@@ -9,6 +9,7 @@ La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho re
 - **[Tea Cozy Website](https://aledrv.github.io/teaCozy/)**: una pagina statica in HTML e CSS per una sala da tè immaginaria. Il codice è nella cartella [`teaCozy/`](teaCozy/).
 - **[Calcolatrice](https://aledrv.github.io/calcolatrice/)**: una calcolatrice web, ospitata in una repository a parte.
 - **[Codice Fiscale Calculator](https://aledrv.github.io/codiceFiscale/)**: calcola il codice fiscale e ne spiega ogni parte. È la versione web di un mio programma in Python. Il codice è nella cartella [`codiceFiscale/`](codiceFiscale/).
+- **[BMI Calculator](https://aledrv.github.io/bmiCalculator/)**: calcola l'indice di massa corporea da altezza e peso e mostra la fascia su una scala colorata. È la versione web di un mio programma in Python. Il codice è nella cartella [`bmiCalculator/`](bmiCalculator/).
 
 ## Struttura
 
@@ -23,6 +24,10 @@ La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho re
 │   ├── style.css
 │   ├── script.js       # Logica di calcolo
 │   └── municipalities.js  # Comuni e codici catastali
+├── bmiCalculator/      # Calcolatore di BMI
+│   ├── index.html
+│   ├── style.css
+│   └── script.js       # Calcolo e fasce di BMI
 ├── assets/
 │   ├── css/style.css   # Stile della home (tema chiaro e scuro)
 │   └── img/            # Favicon, anteprime dei progetti e immagine di condivisione
