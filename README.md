@@ -14,6 +14,7 @@ La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho re
 ```
 .
 ├── index.html          # Pagina principale del sito
+├── assets/img/         # Favicon e anteprime dei progetti
 └── teaCozy/            # Progetto Tea Cozy
     ├── index.html
     └── resources/
