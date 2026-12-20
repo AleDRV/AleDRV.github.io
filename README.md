@@ -14,6 +14,7 @@ La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho re
 ```
 .
 ├── index.html          # Pagina principale del sito
+├── 404.html            # Pagina mostrata per gli indirizzi inesistenti
 ├── robots.txt          # Istruzioni per i motori di ricerca
 ├── sitemap.xml         # Elenco delle pagine per i motori di ricerca
 ├── assets/

@@ -199,3 +199,44 @@ footer p {
   .project { transition: none; }
   .project:hover { transform: none; }
 }
+
+/* ---------- 404 page ---------- */
+.not-found {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.not-found .code {
+  margin: 0;
+  font-size: clamp(4rem, 15vw, 7rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.not-found h1 {
+  margin: 0.5rem 0;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+}
+
+.not-found p { color: var(--muted); max-width: 34rem; }
+
+.button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: var(--accent);
+}
+
+.button:hover { color: #fff; background: var(--accent-hover); }
+
+@media (prefers-color-scheme: dark) {
+  .button, .button:hover { color: #0d1117; }
+}
