@@ -1,3 +1,7 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body{
     font-family: Helvetica, sans-serif;
     font-size: 22px;
@@ -8,13 +12,20 @@ body{
     margin: 0 auto;
 }
 
+img{
+    max-width: 100%;
+    height: auto;
+}
+
 /* Header Section */
 header{
     position: fixed;
+    top: 0;
     z-index: 1;
-    height: 69px;
+    min-height: 69px;
     width: 100%;
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid seashell;
@@ -22,12 +33,14 @@ header{
 }
 
 header img{
+    width: auto;
     height: 50px;
     margin: 10px;
 }
 
 header ul{
-    margin: 10px
+    margin: 10px;
+    padding: 0;
 }
 
 header ul li{
@@ -54,11 +67,19 @@ main{
     align-items: center;
 }
 
+/* Keep section titles visible below the fixed header */
+#mission, #month, #locations{
+    scroll-margin-top: 69px;
+}
+
 .mission{
     margin-top: 69px;
     height: 700px;
-    width: 1200px;
+    width: 100%;
+    max-width: 1200px;
     background-image: url("../images/img-mission-background.jpg");
+    background-size: cover;
+    background-position: center;
     display: flex;
     align-items: center;
 }
@@ -66,10 +87,13 @@ main{
 .mission-label{
     background-color: black;
     width: 100%;
+    padding: 0 10px;
 }
 
 .month{
-    width: 1000px;
+    width: 100%;
+    max-width: 1000px;
+    padding: 0 10px;
 }
 
 .month-photos-container{
@@ -80,14 +104,19 @@ main{
 
 .month-photo img{
     width: 300px;
-    height: 200px;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
     margin-bottom: 10px;
 }
 
 .locations{
     background-image: url("../images/img-locations-background.jpg");
-    height: 500px;
-    width: 1200px;
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    width: 100%;
+    max-width: 1200px;
+    padding: 20px 0;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -97,13 +126,15 @@ main{
     margin: 0 auto;
 }
 
-.locations-container{  
+.locations-container{
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
 }
 
 .locations-item{
     width: 300px;
+    max-width: calc(100% - 40px);
     display: inline-flex;
     flex-direction: column;
     justify-content: space-around;
@@ -121,4 +152,37 @@ main{
     margin-left: 20px;
     font-size: 18px;
     font-weight: 600;
+}
+
+/* Small screens */
+@media (max-width: 600px){
+    body{
+        font-size: 18px;
+    }
+
+    header{
+        justify-content: center;
+    }
+
+    header img{
+        height: 40px;
+        margin: 8px;
+    }
+
+    header ul{
+        margin: 0 10px 8px;
+    }
+
+    header ul li{
+        margin: auto 6px;
+    }
+
+    .mission{
+        margin-top: 86px;
+        height: 420px;
+    }
+
+    #mission, #month, #locations{
+        scroll-margin-top: 86px;
+    }
 }
