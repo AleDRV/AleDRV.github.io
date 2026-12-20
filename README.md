@@ -11,6 +11,8 @@ La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho re
 - **[Codice Fiscale Calculator](https://aledrv.github.io/codiceFiscale/)**: calcola il codice fiscale e ne spiega ogni parte. È la versione web di un mio programma in Python. Il codice è nella cartella [`codiceFiscale/`](codiceFiscale/).
 - **[BMI Calculator](https://aledrv.github.io/bmiCalculator/)**: calcola l'indice di massa corporea da altezza e peso e mostra la fascia su una scala colorata. È la versione web di un mio programma in Python. Il codice è nella cartella [`bmiCalculator/`](bmiCalculator/).
 
+In fondo alla pagina c'è anche la sezione **Certifications**, con i certificati dei corsi Codecademy che ho completato e il link per verificarli.
+
 ## Struttura
 
 ```
