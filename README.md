@@ -4,10 +4,11 @@ Il mio sito personale, pubblicato con [GitHub Pages](https://pages.github.com/) 
 
 ## Contenuti
 
-La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho realizzato seguendo i corsi di [Codecademy](https://www.codecademy.com/):
+La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho realizzato, molti dei quali seguendo i corsi di [Codecademy](https://www.codecademy.com/):
 
 - **[Tea Cozy Website](https://aledrv.github.io/teaCozy/)**: una pagina statica in HTML e CSS per una sala da tè immaginaria. Il codice è nella cartella [`teaCozy/`](teaCozy/).
 - **[Calcolatrice](https://aledrv.github.io/calcolatrice/)**: una calcolatrice web, ospitata in una repository a parte.
+- **[Codice Fiscale Calculator](https://aledrv.github.io/codiceFiscale/)**: calcola il codice fiscale e ne spiega ogni parte. È la versione web di un mio programma in Python. Il codice è nella cartella [`codiceFiscale/`](codiceFiscale/).
 
 ## Struttura
 
@@ -17,6 +18,11 @@ La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho re
 ├── 404.html            # Pagina mostrata per gli indirizzi inesistenti
 ├── robots.txt          # Istruzioni per i motori di ricerca
 ├── sitemap.xml         # Elenco delle pagine per i motori di ricerca
+├── codiceFiscale/      # Calcolatore di codice fiscale
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js       # Logica di calcolo
+│   └── municipalities.js  # Comuni e codici catastali
 ├── assets/
 │   ├── css/style.css   # Stile della home (tema chiaro e scuro)
 │   └── img/            # Favicon, anteprime dei progetti e immagine di condivisione

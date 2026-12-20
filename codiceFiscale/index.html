@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codice Fiscale Calculator · Alessandro</title>
+  <meta name="description" content="Calculate the Italian tax code (codice fiscale) from first name, surname, date and place of birth, with a breakdown of every part of the code.">
+  <link rel="canonical" href="https://aledrv.github.io/codiceFiscale/">
+  <meta name="theme-color" content="#f4f1e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10201a" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aledrv.github.io/codiceFiscale/">
+  <meta property="og:title" content="Codice Fiscale Calculator">
+  <meta property="og:description" content="Calculate the Italian tax code and see how every part of it is built.">
+  <meta property="og:image" content="https://aledrv.github.io/assets/img/preview-codice-fiscale.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Preview of the Codice Fiscale Calculator">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="back" href="../">← All projects</a>
+
+  <main>
+    <header>
+      <h1>Codice Fiscale Calculator</h1>
+      <p class="lead">The <em>codice fiscale</em> is the 16-character Italian tax code. Fill in the form to calculate it and see how each part is built.</p>
+    </header>
+
+    <form id="cf-form" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="first-name">First name</label>
+          <input id="first-name" name="firstName" type="text" autocomplete="off" placeholder="e.g. Mario" required>
+        </div>
+        <div class="field">
+          <label for="surname">Surname</label>
+          <input id="surname" name="surname" type="text" autocomplete="off" placeholder="e.g. Rossi" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="birth-date">Date of birth</label>
+          <input id="birth-date" name="birthDate" type="date" min="1900-01-01" required>
+        </div>
+        <fieldset class="field">
+          <legend>Sex</legend>
+          <div class="segmented">
+            <input type="radio" id="sex-m" name="sex" value="M" checked>
+            <label for="sex-m">Male</label>
+            <input type="radio" id="sex-f" name="sex" value="F">
+            <label for="sex-f">Female</label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="field">
+        <label for="place">Municipality of birth</label>
+        <input id="place" name="place" type="text" list="places" autocomplete="off" placeholder="Start typing, e.g. Roma" required>
+        <datalist id="places"></datalist>
+        <p class="hint">Italian municipalities only. Former municipalities are marked as such.</p>
+      </div>
+
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <h2>Your codice fiscale</h2>
+      <div class="code-line">
+        <output id="code" class="code"></output>
+        <button type="button" id="copy" class="copy">Copy</button>
+      </div>
+      <ol id="breakdown" class="breakdown"></ol>
+    </section>
+
+    <p class="note">This is a learning project: the result is calculated with the official algorithm, but it isn't an official document. In rare cases (two people with the same code) the Agenzia delle Entrate assigns a different one.</p>
+  </main>
+
+  <script src="municipalities.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
