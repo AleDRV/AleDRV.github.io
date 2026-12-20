@@ -1,1 +1,36 @@
-#README#
+# AleDRV.github.io
+
+Il mio sito personale, pubblicato con [GitHub Pages](https://pages.github.com/) all'indirizzo **https://aledrv.github.io/**.
+
+## Contenuti
+
+La pagina principale ([`index.html`](index.html)) raccoglie i progetti che ho realizzato seguendo i corsi di [Codecademy](https://www.codecademy.com/):
+
+- **[Tea Cozy Website](https://aledrv.github.io/teaCozy/)**: una pagina statica in HTML e CSS per una sala da tè immaginaria. Il codice è nella cartella [`teaCozy/`](teaCozy/).
+- **[Calcolatrice](https://aledrv.github.io/calcolatrice/)**: una calcolatrice web, ospitata in una repository a parte.
+
+## Struttura
+
+```
+.
+├── index.html          # Pagina principale del sito
+└── teaCozy/            # Progetto Tea Cozy
+    ├── index.html
+    └── resources/
+        ├── CSS/style.css
+        └── images/
+```
+
+## Vedere il sito in locale
+
+Il sito è fatto solo di file statici, quindi basta aprire `index.html` nel browser. In alternativa si può avviare un piccolo server dalla cartella della repository:
+
+```bash
+python3 -m http.server 8000
+```
+
+e poi aprire http://localhost:8000.
+
+## Pubblicazione
+
+Ogni modifica unita al branch `main` viene pubblicata automaticamente da GitHub Pages.
