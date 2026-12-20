@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMI Calculator · Alessandro</title>
+  <meta name="description" content="Calculate your Body Mass Index (BMI) from height and weight and see which weight category it falls into.">
+  <link rel="canonical" href="https://aledrv.github.io/bmiCalculator/">
+  <meta name="theme-color" content="#140f1c">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aledrv.github.io/bmiCalculator/">
+  <meta property="og:title" content="BMI Calculator">
+  <meta property="og:description" content="Calculate your Body Mass Index and see which weight category it falls into.">
+  <meta property="og:image" content="https://aledrv.github.io/assets/img/preview-bmi-calculator.jpg">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="500">
+  <meta property="og:image:alt" content="Preview of the BMI Calculator">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="back" href="../">← All projects</a>
+
+  <main>
+    <header>
+      <h1>BMI Calculator</h1>
+      <p class="lead">The Body Mass Index is your weight divided by the square of your height. Enter both to calculate it and see which category it falls into.</p>
+    </header>
+
+    <form id="bmi-form" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="height">Height</label>
+          <div class="unit-input">
+            <input id="height" name="height" type="text" inputmode="decimal" autocomplete="off" placeholder="1.75" required>
+            <span aria-hidden="true">m</span>
+          </div>
+          <p class="hint">In metres, e.g. 1.75</p>
+        </div>
+        <div class="field">
+          <label for="weight">Weight</label>
+          <div class="unit-input">
+            <input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off" placeholder="70" required>
+            <span aria-hidden="true">kg</span>
+          </div>
+          <p class="hint">In kilograms, e.g. 70</p>
+        </div>
+      </div>
+
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <section id="result" class="result" aria-live="polite" hidden>
+      <h2>Your BMI</h2>
+      <p class="score"><output id="bmi"></output> <span id="category" class="category"></span></p>
+
+      <div class="gauge" aria-hidden="true">
+        <div class="gauge-bar"></div>
+        <div id="marker" class="gauge-marker"></div>
+      </div>
+
+      <table class="bands">
+        <caption>BMI categories</caption>
+        <thead>
+          <tr><th scope="col">BMI</th><th scope="col">Category</th></tr>
+        </thead>
+        <tbody id="bands"></tbody>
+      </table>
+    </section>
+
+    <p class="note">This is a learning project. BMI is only a rough indicator: it doesn't account for age, sex, muscle mass or body shape, and it isn't meant for children. For advice about your weight, talk to a doctor.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
